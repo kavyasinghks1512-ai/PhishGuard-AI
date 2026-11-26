@@ -1,0 +1,16 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# PhishGuard AI: TrustLens — Runtime Dependencies
+# Install with:  py -m pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Web application framework
+streamlit==1.66.1
+
+# Machine learning — model loading, prediction, and evaluation metrics
+scikit-learn==1.9.1
+joblib==1.5.1
+
+# Data handling — CSV upload and results table in Real Dataset Testing
+pandas==3.1.0
+
+# (numpy is pulled in automatically by scikit-learn and pandas)
