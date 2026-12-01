@@ -1,7 +1,7 @@
 """
-PhishGuard AI: TrustLens
+ScamShield AI: TrustLens
 AI-Powered Cybersecurity Platform & Phishing Intelligence
-Author: PhishGuard AI Team
+Author: ScamShield AI Team
 Framework: Streamlit
 """
 
@@ -20,7 +20,7 @@ import streamlit as st
 # 1. PAGE CONFIGURATION
 # ─────────────────────────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="PhishGuard AI | TrustLens Cybersecurity",
+    page_title="ScamShield AI | Smart Phishing Email and Message Detection System",
     page_icon="🛡️",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -725,8 +725,8 @@ st.markdown(
         <div class="pg-brand-logo-group">
             <div class="pg-brand-icon-box">🛡️</div>
             <div>
-                <h1 class="pg-brand-name">PhishGuard <span>AI</span></h1>
-                <p class="pg-brand-tagline">Enterprise-Grade Explainable Phishing Intelligence</p>
+                <h1 class="pg-brand-name">ScamShield <span>AI</span></h1>
+                <p class="pg-brand-tagline">Smart Phishing Email and Message Detection System</p>
             </div>
         </div>
         <div class="pg-badge-trustlens">
@@ -1480,7 +1480,7 @@ elif current_page == "Dataset Lab":
                             st.download_button(
                                 label="⬇️ Download Predictions as CSV",
                                 data=csv_buf.getvalue(),
-                                file_name=f"phishguard_batch_results_{datetime.now().strftime('%Y%m%d_%H%M')}.csv",
+                                file_name=f"scamshield_batch_results_{datetime.now().strftime('%Y%m%d_%H%M')}.csv",
                                 mime="text/csv",
                                 use_container_width=True
                             )
@@ -1543,7 +1543,7 @@ elif current_page == "Threat Reports":
                 <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:1rem; margin-bottom:1.5rem;">
                     <div>
                         <span style="font-family:'JetBrains Mono'; font-size:0.8rem; color:#00f0ff;">INCIDENT REPORT: {rep_id}</span>
-                        <h2 style="color:#ffffff; margin:4px 0 0; font-size:1.6rem;">PhishGuard AI Incident Dossier</h2>
+                        <h2 style="color:#ffffff; margin:4px 0 0; font-size:1.6rem;">ScamShield AI Incident Dossier</h2>
                     </div>
                     <div style="text-align:right;">
                         <span style="color:#94a3b8; font-size:0.8rem;">TIMESTAMP (UTC)</span>
@@ -1567,7 +1567,7 @@ elif current_page == "Threat Reports":
                     <div class="metric-container">
                         <div class="metric-caption">Engine Version</div>
                         <div style="font-size:1.1rem; font-weight:700; color:#38bdf8; margin-top:4px;">
-                            PhishGuard v2.4 (MNB+Rules)
+                            ScamShield AI (MNB+Rules)
                         </div>
                     </div>
                 </div>
@@ -1616,7 +1616,7 @@ elif current_page == "Threat Reports":
         
         # Build Text Report
         text_report = f"""================================================================================
-PHISHGUARD AI — CYBERSECURITY THREAT INTELLIGENCE REPORT
+SCAMSHIELD AI — CYBERSECURITY THREAT INTELLIGENCE REPORT
 Report ID: {rep_id}
 Generated: {ts}
 ================================================================================
@@ -1649,7 +1649,7 @@ Analysis Mode             : Explainable Multi-Vector Behavioral Assessment
 [3] Report incident to corporate IT Security or official bodies (CISA/FTC).
 
 ================================================================================
-DISCLAIMER: PhishGuard AI provides automated heuristic and machine learning
+DISCLAIMER: ScamShield AI provides automated heuristic and machine learning
 threat analysis. This report is informational and should be paired with human
 investigation.
 ================================================================================
@@ -1658,7 +1658,7 @@ investigation.
             st.download_button(
                 label="📥 Download Full Security Report (.txt)",
                 data=text_report,
-                file_name=f"PhishGuard_Report_{rep_id}.txt",
+                file_name=f"ScamShield_Report_{rep_id}.txt",
                 mime="text/plain",
                 use_container_width=True
             )
@@ -1682,7 +1682,7 @@ investigation.
             st.download_button(
                 label="📊 Download Incident Metadata (.csv)",
                 data=csv_rep_buf.getvalue(),
-                file_name=f"PhishGuard_Incident_{rep_id}.csv",
+                file_name=f"ScamShield_Incident_{rep_id}.csv",
                 mime="text/csv",
                 use_container_width=True
             )
@@ -1921,7 +1921,7 @@ st.markdown(
     """
     <div style="text-align:center; padding:1.5rem 0; color:#64748b; font-size:0.82rem; line-height:1.6;">
         <p style="margin:0 0 6px;">
-            <strong>PhishGuard AI: TrustLens</strong> — Explainable AI Cybersecurity Intelligence Platform
+            <strong>ScamShield AI: TrustLens</strong> — Smart Phishing Email and Message Detection System
         </p>
         <p style="margin:0 0 8px;">
             Designed for third-semester AI-ML research & demonstration. All analysis runs locally on your machine without external data transmission.
